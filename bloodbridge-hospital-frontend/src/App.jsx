@@ -11,7 +11,7 @@ import {
   X
 } from 'lucide-react'
 
-const BACKEND_URL = 'http://localhost:3000'
+const BACKEND_URL = 'http://44.205.161.27'
 
 function App() {
   const [activeTab, setActiveTab] = useState('dashboard')
